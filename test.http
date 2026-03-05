@@ -1,0 +1,9 @@
+# Author 
+# Name: Jayasinghege Don Madhusha Sithumini Jayasinghe 
+# Student ID: 22466972
+
+
+GET http://localhost:5001/api/messages/getchatroom
+
+###
+GET http://localhost:5001/api/messages/getmessages

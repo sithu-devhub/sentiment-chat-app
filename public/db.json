@@ -1,0 +1,107 @@
+
+{
+    "_author": {
+    "name": "Jayasinghege Don Madhusha Sithumini Jayasinghe",
+    "studentID": "22466972"
+  },
+
+
+  
+  "users": [
+    {
+      "id": 1,
+      "username": "Ann",
+      "password": "111111"
+    },
+    {
+      "id": 2,
+      "username": "Ben",
+      "password": "111111"
+    }
+  ],
+  "chatrooms": [
+    {
+      "id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "name": "Main Chatroom",
+      "description": "The main chatroom for all users",
+      "created_at": "2023-10-15T14:30:00.000Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "123e4567-e89b-12d3-a456-426614174001",
+      "content": "Hello everyone!",
+      "user_id": "123e4567-e89b-12d3-a456-426614174000",
+      "username": "admin",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2023-10-15T14:35:00.000Z",
+      "sentiment": "positive"
+    },
+    {
+      "id": "123e4567-e89b-12d3-a456-426614174002",
+      "content": "How are you all doing today?",
+      "user_id": "123e4567-e89b-12d3-a456-426614174000",
+      "username": "admin",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2023-10-15T14:36:00.000Z",
+      "sentiment": "neutral"
+    },
+    {
+      "id": "123e4567-e89b-12d3-a456-426614174003",
+      "content": "Hello, this is a new message!",
+      "user_id": "123e4567-e89b-12d3-a456-426614174000",
+      "username": "admin",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2023-10-15T14:40:00.000Z",
+      "sentiment": "negative"
+    },
+    {
+      "id": "3314b9ab-e479-439e-9f13-3d8f4c9dbd34",
+      "content": "hi",
+      "user_id": "5fb69d8c-b65b-4571-905a-ccabb8225860",
+      "username": "111",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2025-04-30T16:33:28.401Z",
+      "sentiment": null
+    },
+    {
+      "id": "323bac16-9011-41c9-9e68-074f177efefc",
+      "content": "hi",
+      "user_id": "5fb69d8c-b65b-4571-905a-ccabb8225860",
+      "username": "111",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2025-04-30T16:39:07.571Z",
+      "sentiment": null
+    },
+    {
+      "id": "4f84854d-1e98-43c4-9193-2c24c6dad95d",
+      "content": "sad",
+      "user_id": "5fb69d8c-b65b-4571-905a-ccabb8225860",
+      "username": "111",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2025-04-30T16:39:16.480Z",
+      "sentiment": null
+    },
+    {
+      "id": "f2efb0ac-0868-41f4-89e3-bc50326ee2ea",
+      "content": "hi",
+      "user_id": "5fb69d8c-b65b-4571-905a-ccabb8225860",
+      "username": "111",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2025-04-30T16:47:36.472Z",
+      "sentiment": null
+    },
+    {
+      "id": "c352924b-d0d8-4732-a90b-f26a994dcca5",
+      "content": "hi",
+      "user_id": "31653680-5afd-4b12-b60d-d302cffee69e",
+      "username": "sithu",
+      "chatroom_id": "5cbda402-f3c8-41c3-aa48-f92cf3b1e3e9",
+      "created_at": "2025-04-30T16:48:16.740Z",
+      "sentiment": null
+    }
+  ],
+  "sentiment": {
+    "sentiment": "positive"
+  }
+}

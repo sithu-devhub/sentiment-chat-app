@@ -1,0 +1,111 @@
+/* Author 
+Name: Jayasinghege Don Madhusha Sithumini Jayasinghe 
+Student ID: 22466972 */
+
+.navbar-container {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 1040;
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: #111;
+    text-decoration: none;
+  }
+  
+  .navbar-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .navbar-btn {
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar-btn.logout {
+    background-color: #ffffff;
+    color: #dc3545;
+    border: 2px solid #dc3545;
+  }
+  
+  .navbar-btn.login {
+    background-color: transparent;
+    border: 2px solid #007bff;
+    color: #007bff;
+  }
+  
+  .navbar-btn.login:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .navbar-btn.register {
+    background-color: #007bff;
+    color: white;
+    border: none;
+  }
+  
+  .navbar-btn.register:hover {
+    background-color: #0056b3;
+  }
+  
+  .navbar-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-user {
+  margin-right: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-username {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  background-color: #f3f4f6; /* light grey */
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-username strong {
+  margin-left: 4px;
+  color: #007bff; /* blue tone */
+}
+
+
+.navbar-username::before {
+  content: '👋';
+  font-size: 16px;
+}
+
+

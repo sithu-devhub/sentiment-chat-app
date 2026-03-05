@@ -1,0 +1,13 @@
+{
+  "_author": "Jayasinghege Don Madhusha Sithumini Jayasinghe",
+  "_studentID": "22466972",
+
+
+
+  "routes": {
+    "/api/messages/getchatroom": "/chatrooms/0",
+    "/api/messages/getmessages": "/messages",
+    "/api/messages/sendmessage": "/messages",
+    "/api/messages/analyze": "/sentiment"
+  }
+}
